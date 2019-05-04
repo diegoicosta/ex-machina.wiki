@@ -1,5 +1,6 @@
 **PyTorch** é um framework relativamente novo. É um framework Python, criado pelo [Facebook](https://code.fb.com/ai-research/pytorch-developer-ecosystem-expands-1-0-stable-release/), aberto como **open source** em 2017, e vem crescendo em popularidade dentre praticantes de _Machine Learning_. É o [segundo projeto](https://octoverse.github.com/projects) que mais cresce no github.
 
+Github: https://github.com/pytorch/pytorch
 ## O Grande Diferencial: “Define by Run”
 O mais comum em frameworks de _Machine Learning_ é haver [dois tipos de interpretadores](https://medium.com/intuitionmachine/pytorch-dynamic-computational-graphs-and-modular-deep-learning-7e7f89f18d1):
 1. O da **Linguagem de Programação** usada
