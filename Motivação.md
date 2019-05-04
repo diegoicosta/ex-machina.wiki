@@ -11,7 +11,6 @@ No entanto, **PyTorch** vem crescendo como uma alternativa interessante e tem al
 
 Do ponto de vista de um programador com uma certa experiência (_+/-20 anos_), o modelo de programação do _TensorFlow_ é um tanto quanto _"estranho"_: Primeiro se definie o grafo computacional e somente depois ele é executado. Dado que Python é uma linguagem imperativa, não é muito natural escrever uma linha de código que na verdade não esta sendo executada naquela sequência. 
 
-**PyTorch** não segue esse modelo. Os grafos são dinâmicos, e cada linha é executada verdadeiramente na sequência em que foram escritas.
-
+**PyTorch** não segue esse modelo. Os grafos são dinâmicos, e cada linha é executada verdadeiramente na sequência em que foram escritas. Não por acaso ele vem sendo [adotado principalmente](https://www.developereconomics.com/tensorflow-vs-pytorch) por desenvolvedores Python.
 
 
