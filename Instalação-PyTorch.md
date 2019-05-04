@@ -1,13 +1,11 @@
-# PyTorch Install
-
 Há [várias maneiras](https://pytorch.org/get-started/locally/) de se instalar o _PyTorch_, a que nos pareceu mais simples é seguir a recomendação via _Anaconda_.
 
-### Miniconda
+## Miniconda
 Por ser mais leve, menos dependências, menor e mais rapidamente instalado, vamos instalar a versão reduzida do _Anaconda_, o [Miniconda](https://docs.conda.io/en/latest/miniconda.html).
 
 Para uso do PyTorch é recomendável usar python versão 3.6 ou acima. Selecione a versão correspondente do seu Sistema Operacional e baixe a versão 3.x que estiver disponível.
 
-![](https://raw.githubusercontent.com/diegoicosta/ex-machina/master/miniconda_install.png)
+![](https://raw.githubusercontent.com/diegoicosta/ex-machina/master/images/miniconda_install.png)
 
 É só seguir as instruções de instalação do Miniconda.
 
