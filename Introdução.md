@@ -18,6 +18,12 @@ Ser previsível é ser também pouco flexível, e as vezes isso é um problema.
 
 ![](https://raw.githubusercontent.com/diegoicosta/ex-machina/master/graph-dinamic.gif)
 
+## Tensors
+Como vem se tornando comum nos frameworks de _Machine Learning_, a estrutura de dados utilizada é uma generalização de vetores e matrizes, **Tensors**.
+
+![](https://github.com/diegoicosta/ex-machina/blob/master/tensors.jpeg)
+
+Qualquer dado processado pelo gráfo obrigatoriamente precisa ser transformando num **Tensor**
 
 
 
