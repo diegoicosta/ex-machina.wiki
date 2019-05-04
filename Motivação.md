@@ -4,7 +4,7 @@ Atualmente _Deep Learning / Machine Learning / Neural Networks_ são temas cada 
 
 O **Hype** em cima do assunto cresceu muito no último ano e não parece estar diminuíndo. Dentre as várias possíveis soluções, [TensorFlow](https://www.tensorflow.org/) é a mais popular atualmente e não por acaso foi tema em nosso curso. 
 
-![Chuck D](https://raw.githubusercontent.com/diegoicosta/ex-machina/master/dontbelievethehype.jpg)
+![Chuck D](https://raw.githubusercontent.com/diegoicosta/ex-machina/master/images/dontbelievethehype.jpg)
 ```Chuck D, Public Enemy```
 
 No entanto, **PyTorch** vem crescendo como uma alternativa interessante e tem algumas características que nos chamaram atenção e que o diferenciam positivamente de seu colega popular. 
