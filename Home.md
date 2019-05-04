@@ -1,1 +1,3 @@
-Welcome to the ex-machina wiki!
+# Pytorch Tutorial
+
+![](http://pytorch.org/assets/images/logo-dark.svg)
