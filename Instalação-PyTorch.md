@@ -1,20 +1,29 @@
-## PyTorch Install
+# PyTorch Install
 
-A recomendação é instalar o PyTorch via Anaconda, logo é preciso instalar o Anaconda primeiro.
+Há [várias maneiras](https://pytorch.org/get-started/locally/) de se instalar o _PyTorch_, a que nos pareceu mais simples é seguir a recomendação via _Anaconda_.
 
-Por ser mais leve, vamos instalar sua versão reduzida, o [Miniconda](https://docs.conda.io/en/latest/miniconda.html).
+### Miniconda
+Por ser mais leve, menos dependências, menor e mais rapidamente instalado, vamos instalar a versão reduzida do _Anaconda_, o [Miniconda](https://docs.conda.io/en/latest/miniconda.html).
 
-Para uso do PyTorch é recomendável usar python versão 3.6 ou acima. Selecione a versão correspondente do seu SO e baixe a versão 3.x que estiver disponível.
+Para uso do PyTorch é recomendável usar python versão 3.6 ou acima. Selecione a versão correspondente do seu Sistema Operacional e baixe a versão 3.x que estiver disponível.
 
-Seguindo as instruções de instalação do Miniconda, basta usa-lo para primeiro instar o `numpy` ...
+![](https://raw.githubusercontent.com/diegoicosta/ex-machina/master/miniconda_install.png)
 
-```shell 
+É só seguir as instruções de instalação do Miniconda.
+
+## Finalmente, PyTorch
+
+Em dois comandos _Anaconda_ o PyTorch é instalado.
+
+Primeiro, uma dependência importante: `numpy` ...
+
+```zsh 
 $ conda install numpy
 ``` 
 
-em seguida o próprio PyTorch
+Em seguida o próprio PyTorch
 
-```shell
+```zsh
 $ conda install pytorch torchvision -c pytorch
 ```
 
@@ -25,6 +34,7 @@ Crie um script python `my_script.py` com conteúdo abaixo e execute-o (`$ python
 ```python 
 from __future__ import print_function
 import torch
+
 x = torch.rand(5, 3)
 print(x)
 ```
@@ -39,3 +49,5 @@ tensor([[0.3380, 0.3845, 0.3217],
 
 
 
+
+***
