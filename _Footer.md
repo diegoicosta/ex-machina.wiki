@@ -1,1 +1,1 @@
-**PyTorch** tutorial
+**PyTorch** tutorial ![](http://pytorch.org/assets/images/logo-dark.svg)
