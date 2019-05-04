@@ -4,7 +4,7 @@
          <li>[[Motivaçao|Motivação]]</li>
          <li>[[Introdução|Introdução]]</li>
          <li>[[Instalação|Instalação PyTorch]]</li>
-         <li>[[Exemplo|FLOW-V1-BOL02]]</li>
+         <li>[[Exemplo|https://github.com/diegoicosta/pytorch-tutorial/blob/master/SLN2019_Classification-checkpoint.ipynb]]</li>
          <li>[[Conclusão|Conclusão]]</li>
     </ul>
   </li>
